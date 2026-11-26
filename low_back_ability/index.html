@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Low Back · Training</title>
+<!-- Personal page: reachable only by link, kept out of search engines. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#080D0F">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,300..500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="eyebrow">Low back · training</p>
+    <h1 id="dayTitle">Flow Day</h1>
+    <nav class="tabs" role="tablist" aria-label="Routine" id="tabs"></nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <section class="daybar">
+    <p class="meta" id="dayMeta"></p>
+    <div class="dayactions">
+      <button class="btn btn-primary" id="startGuided" type="button">Start guided</button>
+      <button class="btn btn-ghost" id="resetDay" type="button">Reset today</button>
+    </div>
+  </section>
+  <ol class="list" id="list"></ol>
+  <p class="foot">Progress is saved on this device only.</p>
+</main>
+
+<!-- Exercise details -->
+<dialog class="sheet" id="detail" aria-labelledby="dName">
+  <div class="sheet-inner">
+    <div class="sheet-head">
+      <h2 id="dName"></h2>
+      <button class="icon" type="button" data-close aria-label="Close">✕</button>
+    </div>
+    <div class="video-slot" id="dVideo"></div>
+    <div id="dBody"></div>
+    <div class="sheet-actions">
+      <button class="btn btn-primary" id="dStart" type="button">Start this exercise</button>
+      <button class="btn btn-ghost" id="dToggle" type="button">Mark done</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Workout player -->
+<dialog class="player" id="player" aria-labelledby="pName">
+  <div class="player-inner">
+    <div class="p-head">
+      <button class="icon" type="button" id="pClose" aria-label="Stop workout">✕</button>
+      <div class="p-title">
+        <p class="eyebrow" id="pCount"></p>
+        <h2 id="pName"></h2>
+      </div>
+      <button class="icon" type="button" id="pVidToggle" aria-label="Show or hide video">▶︎</button>
+    </div>
+    <div class="video-slot small" id="pVideo"></div>
+    <div class="stage" id="stage" aria-live="polite"></div>
+    <div class="p-controls" id="pControls"></div>
+  </div>
+</dialog>
+
+<script src="exercises.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
